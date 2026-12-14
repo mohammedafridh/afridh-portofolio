@@ -1,0 +1,189 @@
+I have created a complete single-page personal portfolio website UI using Google Stitch. I want you to convert this design into a fully functional, production-quality web application.
+TECHNOLOGY STACK:
+
+
+Next.js (App Router)
+
+React.js
+
+TypeScript
+
+Tailwind CSS
+
+Lucide React for icons
+IMPORTANT DESIGN INSTRUCTIONS:
+
+
+Carefully follow the provided Google Stitch UI design.
+
+Maintain the exact visual style, layout, spacing, typography, colors, gradients, backgrounds, borders, shadows, and component positioning.
+
+Do not redesign the website or introduce a different design system.
+
+Maintain the dark theme and accent colors consistently throughout all sections.
+
+Ensure the implementation closely matches the provided design on both desktop and mobile.
+
+Reuse components wherever possible and maintain clean, reusable, well-structured code.
+WEBSITE STRUCTURE:
+Implement the entire portfolio as a single-page application with the following sections:
+
+
+Navigation Bar
+
+Hero Section
+
+About Me
+
+Technical Skills
+
+Professional Experience
+
+Featured Projects
+
+Contact Section
+
+Footer
+FUNCTIONAL REQUIREMENTS:
+
+
+Navigation:
+
+
+Implement smooth scrolling to each section.
+
+Highlight the active navigation section.
+
+Make the navbar responsive with a mobile hamburger menu.
+
+Implement a working Download CV button.
+
+Hero Section:
+
+
+Implement functional social media links.
+
+Explore My Work should scroll to the Projects section.
+
+Get In Touch should scroll to the Contact section.
+
+Add subtle animations without affecting performance.
+
+About Me:
+
+
+Display professional information and experience highlights.
+
+Download Resume should download the actual CV PDF.
+
+Technical Skills:
+
+
+Display technologies using appropriate icons.
+
+Organize skills into their respective categories.
+
+Add subtle hover effects.
+
+Professional Experience:
+
+
+Implement a clean experience timeline.
+
+Ensure all experience details are properly structured and readable.
+
+Featured Projects:
+
+
+Create reusable project cards.
+
+Display project screenshots, descriptions, and technology badges.
+
+Implement functional Live Demo and GitHub buttons wherever links are available.
+
+Add subtle hover animations.
+
+Make project cards responsive.
+
+Contact Section:
+
+
+Implement a contact form with Name, Email, Subject, and Message fields.
+
+Add proper form validation.
+
+Display appropriate success and error messages.
+
+Do not create a fake submission flow. If no backend or email service is configured, clearly separate the form UI from the actual submission integration.
+
+Footer:
+
+
+Implement working social media links.
+
+Add a functional Back to Top button.
+
+Display the current year dynamically.
+CODE ARCHITECTURE:
+
+
+Use reusable React components.
+
+Keep each major section in a separate component.
+
+Maintain project information, skills, and experience details in organized data files.
+
+Use TypeScript interfaces and types.
+
+Use clean and maintainable code.
+
+Avoid unnecessary dependencies.
+
+Use Next.js Image where appropriate.
+
+Follow Next.js best practices.
+RESPONSIVENESS:
+Ensure the website works correctly on:
+
+
+Desktop
+
+Laptop
+
+Tablet
+
+Mobile devices
+Pay particular attention to navigation, hero layout, project cards, typography, spacing, and image sizing on smaller screens.
+ANIMATIONS:
+Use Framer Motion or lightweight CSS animations where appropriate:
+
+
+Smooth section entrance animations.
+
+Subtle hover effects.
+
+Button interactions.
+
+Hero content animations.
+
+Project card transitions.
+Avoid excessive animations.
+FINAL REQUIREMENTS:
+
+
+Build a complete working single-page portfolio.
+
+Do not create additional pages.
+
+Do not omit any section from the provided design.
+
+Do not replace actual content with generic placeholder text.
+
+Do not invent professional experience, projects, achievements, or contact information.
+
+Preserve the original Google Stitch design as closely as possible.
+
+Ensure there are no TypeScript errors, broken imports, or console errors.
+
+Organize the project so it is easy to maintain and extend.
+Before implementing, inspect the provided UI design and understand the complete layout. Then implement the website section by section, ensuring visual consistency with the original design. You can hotlink images from the html

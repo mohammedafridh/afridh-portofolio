@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #ADC6FF;
+  --color-on-primary: #002E6A;
+  --color-primary-container: #4D8EFF;
+  --color-on-primary-container: #001C46;
+  --color-secondary: #D2BBFF;
+  --color-on-secondary: #3F008E;
+  --color-secondary-container: #6001D1;
+  --color-on-secondary-container: #C9AEFF;
+  --color-tertiary: #FFB786;
+  --color-on-tertiary: #502400;
+  --color-error: #FFB4AB;
+  --color-on-error: #690005;
+  --color-background: #11131A;
+  --color-on-background: #E2E2EC;
+  --color-surface: #11131A;
+  --color-surface-dim: #0C0E15;
+  --color-surface-bright: #373941;
+  --color-surface-container-lowest: #0C0E15;
+  --color-surface-container-low: #191B23;
+  --color-surface-container: #1D1F27;
+  --color-surface-container-high: #282A31;
+  --color-surface-container-highest: #33343C;
+  --color-on-surface: #E2E2EC;
+  --color-on-surface-variant: #C2C6D6;
+  --color-outline: #8C909F;
+  --color-outline-variant: #424754;
+  --color-electric-blue: #4D8EFF;
+  --color-electric-violet: #A476FF;
+
+  --font-display: var(--font-manrope), sans-serif;
+  --font-headline: var(--font-manrope), sans-serif;
+  --font-title: var(--font-jakarta), sans-serif;
+  --font-body: var(--font-jakarta), sans-serif;
+  --font-label: var(--font-jakarta), sans-serif;
+  --font-mono: var(--font-fira-code), monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: #11131A;
+    color: #E2E2EC;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+.bg-tech-grid {
+  background-image:
+    linear-gradient(to right, rgba(77, 142, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(77, 142, 255, 0.06) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+.hero-glow {
+  background: radial-gradient(
+    circle at 60% 40%,
+    rgba(77, 142, 255, 0.16),
+    rgba(164, 118, 255, 0.08) 45%,
+    transparent 72%
+  );
+}
+
+@keyframes floatSlow {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.animate-float-1 {
+  animation: floatSlow 5s ease-in-out infinite;
+}
+
+.animate-float-2 {
+  animation: floatSlow 6s ease-in-out 1s infinite;
+}
+
+.animate-float-3 {
+  animation: floatSlow 5.5s ease-in-out 0.5s infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-1,
+  .animate-float-2,
+  .animate-float-3 {
+    animation: none;
+  }
+}
