@@ -20,6 +20,8 @@ import {
 } from '@/lib/contact';
 import type { ContactFormErrors, ContactFormValues } from '@/types/portfolio';
 import { cn } from '@/lib/utils';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { faWhatsapp } from '@fortawesome/free-brands-svg-icons';
 
 interface ContactSectionProps {
   subject: string;
@@ -172,6 +174,22 @@ export default function ContactSection({
 
             <div className="flex items-center gap-4">
               <a
+                href={PROFILE.whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex-1 p-4 rounded-md bg-surface-container-low border border-outline-variant/50 hover:border-primary transition-colors duration-200 flex items-center gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+              >
+                <FontAwesomeIcon
+                  icon={faWhatsapp}
+                  className="w-4 h-4 text-primary shrink-0"
+                  aria-hidden="true"
+                />
+                <span className="font-label text-[14px] leading-[20px] font-semibold text-on-surface">
+                  Whatsapp
+                </span>
+              </a>
+
+               <a
                 href={PROFILE.linkedinUrl}
                 target="_blank"
                 rel="noopener noreferrer"

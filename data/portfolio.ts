@@ -22,6 +22,7 @@ export const PROFILE = {
   email: 'afridh7788@gmail.com',
   linkedinUrl: 'https://www.linkedin.com/in/mohamed-afridh-a4b5b0346/',
   githubUrl: '',
+  whatsappUrl:'https://wa.me/94763641541',
   heroImage: heroVisual,
   heroImageAlt: 'Abstract 3D developer architecture and code prism',
 };
@@ -46,6 +47,12 @@ export const SOCIAL_LINKS: SocialLink[] = [
     id: 'email',
     label: 'Email',
     href: `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(PROFILE.email)}`,
+    external: true,
+  },
+   {
+    id: 'whatsapp',
+    label: 'Whatsapp',
+    href: PROFILE.whatsappUrl,
     external: true,
   },
   // {

@@ -1,6 +1,8 @@
 import { Github, Linkedin, Mail } from 'lucide-react';
 import { SOCIAL_LINKS } from '@/data/portfolio';
 import { cn } from '@/lib/utils';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { faWhatsapp } from '@fortawesome/free-brands-svg-icons';
 
 interface SocialLinksProps {
   size?: 'sm' | 'md';
@@ -14,12 +16,15 @@ export default function SocialLinks({
   const sizeClass = size === 'sm' ? 'w-9 h-9' : 'w-10 h-10';
   const iconClass = size === 'sm' ? 'w-4 h-4' : 'w-[18px] h-[18px]';
 
-  const renderIcon = (id: 'linkedin' | 'email') => {
+  const renderIcon = (id: 'linkedin' | 'email' | 'whatsapp') => {
     switch (id) {
       case 'linkedin':
         return <Linkedin className={iconClass} aria-hidden="true" />;
       case 'email':
         return <Mail className={iconClass} aria-hidden="true" />;
+      case 'whatsapp':
+        return <FontAwesomeIcon
+                  icon={faWhatsapp} className={iconClass} aria-hidden="true" />;
       // case 'github':
       //   return <Github className={iconClass} aria-hidden="true" />;
     }
