@@ -17,7 +17,7 @@ export default function ExperienceSection() {
         transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
         className="max-w-[1200px] mx-auto px-6 flex flex-col gap-12"
       >
-        <div className="flex flex-col gap-2 max-w-2xl">
+        <div className="flex flex-col gap-2 max-w-2xl" data-aos="zoom-in-right">
           <span className="font-mono text-[12px] leading-[16px] tracking-widest uppercase font-medium text-primary">
             Career
           </span>
