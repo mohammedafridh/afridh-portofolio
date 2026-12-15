@@ -21,7 +21,7 @@ export const PROFILE = {
   headline: 'Building Digital Experiences Through Code.',
   email: 'afridh7788@gmail.com',
   linkedinUrl: 'https://www.linkedin.com/in/mohamed-afridh-a4b5b0346/',
-  githubUrl: 'https://github.com/mohammedafridh',
+  githubUrl: '',
   heroImage: heroVisual,
   heroImageAlt: 'Abstract 3D developer architecture and code prism',
 };
@@ -43,17 +43,17 @@ export const SOCIAL_LINKS: SocialLink[] = [
     external: true,
   },
   {
-    id: 'github',
-    label: 'GitHub',
-    href: PROFILE.githubUrl,
-    external: true,
-  },
-  {
     id: 'email',
     label: 'Email',
     href: `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(PROFILE.email)}`,
     external: true,
   },
+  // {
+  //   id: 'github',
+  //   label: 'GitHub',
+  //   href: PROFILE.githubUrl,
+  //   external: true,
+  // },
 ];
 
 export const ABOUT_HIGHLIGHTS: AboutHighlight[] = [
@@ -74,7 +74,7 @@ export const ABOUT_HIGHLIGHTS: AboutHighlight[] = [
   {
     id: 'end-to-end',
     title: 'End-to-End Project Delivery',
-    description: 'From database schema design and APIs to Docker, Nginx, and CI/CD deployment.',
+    description: 'From database schema design and REST API development to containerized application deployment using Docker, Nginx, IIS, and Windows Services.',
     iconName: 'rocket',
     accent: 'primary',
   },

@@ -37,13 +37,15 @@ export default function HeroSection() {
             </p>
           </div>
 
+          
+
           <p className="font-body text-[17px] leading-[28px] text-on-surface-variant max-w-prose text-pretty">
-            I&apos;m a Full Stack Developer specializing in building scalable
-            web applications, enterprise solutions, and modern digital
-            experiences with{' '}
+            I&apos;m a Full Stack Developer specializing in building scalable web applications, 
+            enterprise solutions, and modern digital experiences using{' '}
             <span className="text-primary font-medium">React.js</span>,{' '}
-            <span className="text-secondary font-medium">Next.js</span>, and{' '}
-            <span className="text-primary font-medium">Node.js</span>.
+            <span className="text-secondary font-medium">Next.js</span>, {' '}
+            <span className="text-primary font-medium">Node.js</span>, and{' '}
+            <span className="text-primary font-medium">Databases</span>.
           </p>
 
           <div className="flex flex-wrap items-center gap-4 pt-1">

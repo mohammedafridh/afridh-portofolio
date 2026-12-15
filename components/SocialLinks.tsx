@@ -14,14 +14,14 @@ export default function SocialLinks({
   const sizeClass = size === 'sm' ? 'w-9 h-9' : 'w-10 h-10';
   const iconClass = size === 'sm' ? 'w-4 h-4' : 'w-[18px] h-[18px]';
 
-  const renderIcon = (id: 'linkedin' | 'github' | 'email') => {
+  const renderIcon = (id: 'linkedin' | 'email') => {
     switch (id) {
       case 'linkedin':
         return <Linkedin className={iconClass} aria-hidden="true" />;
-      case 'github':
-        return <Github className={iconClass} aria-hidden="true" />;
       case 'email':
         return <Mail className={iconClass} aria-hidden="true" />;
+      // case 'github':
+      //   return <Github className={iconClass} aria-hidden="true" />;
     }
   };
 

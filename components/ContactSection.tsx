@@ -186,7 +186,7 @@ export default function ContactSection({
                 </span>
               </a>
 
-              <a
+              {/* <a
                 href={PROFILE.githubUrl}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -199,7 +199,7 @@ export default function ContactSection({
                 <span className="font-label text-[14px] leading-[20px] font-semibold text-on-surface">
                   GitHub
                 </span>
-              </a>
+              </a> */}
             </div>
           </div>
         </div>

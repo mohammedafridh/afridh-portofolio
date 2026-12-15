@@ -15,7 +15,7 @@ export interface NavItem {
 }
 
 export interface SocialLink {
-  id: 'linkedin' | 'github' | 'email';
+  id: 'linkedin' | 'email';
   label: string;
   href: string;
   external: boolean;

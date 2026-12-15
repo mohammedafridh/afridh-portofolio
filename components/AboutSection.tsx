@@ -51,20 +51,19 @@ export default function AboutSection({ onDownloadResume }: AboutSectionProps) {
             <p className="font-body text-[17px] leading-[28px] text-on-surface-variant text-pretty">
               With over{' '}
               <span className="text-on-surface font-semibold tabular-nums">
-                3+ years
+                3+ years of software engineering experience,
               </span>{' '}
-              of hands-on software engineering experience, I design and ship
-              production-grade full-stack applications that solve real
-              operational challenges.
+              I specialize in building scalable full-stack applications, 
+              and software that addresses real-world business requirements.
             </p>
             <p className="font-body text-[15px] leading-[24px] text-on-surface-variant text-pretty">
-              My background spans custom ERP systems, deep{' '}
+              My experience includes integrating external applications with{' '}
               <span className="text-on-surface font-medium">
                 SAP Business One
               </span>{' '}
-              integrations via Service Layer and HANA SQL, secure REST APIs,
-              relational and NoSQL database architecture, and end-to-end
-              production deployments across Linux and Windows servers.
+              via Service Layer and HANA SQL to reduce individual SAP licence requirements,
+              secure REST APIs, relational and NoSQL database architecture, and end-to-end
+              production deployments.
             </p>
           </div>
 
