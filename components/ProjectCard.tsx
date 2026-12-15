@@ -104,11 +104,10 @@ export default function ProjectCard({
   }
 
   return (
-    <article className="h-full rounded-lg bg-surface-container-low border border-outline-variant/50 overflow-hidden flex flex-col justify-between hover:border-primary/60 hover:-translate-y-1 transition-all duration-200 ease-out">
+    <article onClick={() => onSelectProject(project)} className="h-full rounded-lg bg-surface-container-low border border-outline-variant/50 overflow-hidden flex flex-col justify-between hover:border-primary/60 hover:-translate-y-1 transition-all duration-200 ease-out">
       <div className="flex flex-col">
         <button
           type="button"
-          onClick={() => onSelectProject(project)}
           aria-label={`Inspect ${project.title} preview`}
           className="relative aspect-video w-full overflow-hidden bg-surface-container border-b border-outline-variant/40 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary group"
         >

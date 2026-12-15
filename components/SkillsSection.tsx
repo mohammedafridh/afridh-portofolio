@@ -60,9 +60,10 @@ export default function SkillsSection() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
-          {SKILL_CATEGORIES.map((category) => (
+          {SKILL_CATEGORIES.map((category,index) => (
             <article
               key={category.id}
+              data-aos="zoom-in-right" data-aos-anchor-placement="top-center" data-aos-delay={`${index*100}`}
               className={cn(
                 'h-full p-6 rounded-lg bg-surface-container-low border border-outline-variant/50 flex flex-col gap-4 transition-colors duration-200',
                 category.accent === 'secondary'

@@ -17,10 +17,7 @@ export default function HeroSection() {
 
       <div className="relative max-w-[1200px] mx-auto px-6 py-12 lg:py-24 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
         {/* Left Column */}
-        <motion.div
-          initial={{ opacity: 0, y: 12 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
+        <div data-aos="fade-right"
           className="lg:col-span-7 flex flex-col gap-6"
         >
           <div className="flex flex-col gap-2">
@@ -71,13 +68,10 @@ export default function HeroSection() {
             </span>
             <SocialLinks size="md" />
           </div>
-        </motion.div>
+        </div>
 
         {/* Right Column: Visual + Floating Tech Badges */}
-        <motion.div
-          initial={{ opacity: 0, scale: 0.98 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1], delay: 0.05 }}
+        <div data-aos="fade-left"
           className="lg:col-span-5 relative flex items-center justify-center"
         >
           <div className="relative w-full max-w-[440px]">
@@ -127,7 +121,7 @@ export default function HeroSection() {
               </span>
             </div>
           </div>
-        </motion.div>
+        </div>
       </div>
     </section>
   );

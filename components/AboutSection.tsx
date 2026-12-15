@@ -81,9 +81,10 @@ export default function AboutSection({ onDownloadResume }: AboutSectionProps) {
 
         {/* Three Compact Highlight Cards */}
         <div className="lg:col-span-6 grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-1 gap-4">
-          {ABOUT_HIGHLIGHTS.map((item) => (
+          {ABOUT_HIGHLIGHTS.map((item,index) => (
             <article
               key={item.id}
+              data-aos="zoom-in-up" data-aos-anchor-placement="top-center" data-aos-delay={`${index*100}`}
               className="p-6 rounded-lg bg-surface-container-low border border-outline-variant/50 flex items-start gap-4"
             >
               <div

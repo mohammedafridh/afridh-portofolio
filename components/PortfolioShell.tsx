@@ -1,6 +1,6 @@
 'use client';
 
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { CheckCircle2 } from 'lucide-react';
 import Navbar from '@/components/Navbar';
 import HeroSection from '@/components/HeroSection';
@@ -10,11 +10,27 @@ import ExperienceSection from '@/components/ExperienceSection';
 import ProjectsSection from '@/components/ProjectsSection';
 import ContactSection from '@/components/ContactSection';
 import Footer from '@/components/Footer';
+import AOS from 'aos';
+import 'aos/dist/aos.css';
 
 export default function PortfolioShell() {
   const [cvToastVisible, setCvToastVisible] = useState(false);
   const [contactSubject, setContactSubject] = useState<string>('');
   const toastTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  useEffect(()=>{
+    const initAOS = async()=>{
+      await import("aos")
+      AOS.init({
+        duration:1000,
+        easing:"ease",
+        once:true,
+        anchorPlacement:"top-bottom"
+      })
+    }
+
+    initAOS()
+  },[])
 
   const handleDownloadCv = () => {
     const link = document.createElement('a');
