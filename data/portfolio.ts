@@ -115,7 +115,7 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
     title: 'Databases',
     iconName: 'database',
     accent: 'primary',
-    skills: ['PostgreSQL', 'Microsoft SQL Server', 'MongoDB'],
+    skills: ['PostgreSQL', 'Microsoft SQL Server', 'MongoDB', 'Supabase'],
   },
   {
     id: 'enterprise',
