@@ -104,7 +104,7 @@ export default function ProjectCard({
   }
 
   return (
-    <article onClick={() => onSelectProject(project)} className="h-full rounded-lg bg-surface-container-low border border-outline-variant/50 overflow-hidden flex flex-col justify-between hover:border-primary/60 hover:-translate-y-1 transition-all duration-200 ease-out">
+    <article className="h-full rounded-lg bg-surface-container-low border border-outline-variant/50 overflow-hidden flex flex-col justify-between hover:border-primary/60 hover:-translate-y-1 transition-all duration-200 ease-out">
       <div className="flex flex-col">
         <button
           type="button"
@@ -115,6 +115,7 @@ export default function ProjectCard({
             src={project.image}
             alt={project.imageAlt}
             fill
+            onClick={() => onSelectProject(project)}
             sizes="(max-width: 768px) 100vw, 560px"
             referrerPolicy="no-referrer"
             className="object-cover transition-transform duration-300 group-hover:scale-[1.02]"
