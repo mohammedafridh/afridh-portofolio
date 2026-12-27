@@ -254,8 +254,7 @@ export const PROJECTS: ProjectEntry[] = [
       { label: 'React.js', accent: 'primary' },
       { label: 'TypeScript', accent: 'primary' },
       { label: 'Tailwind CSS', accent: 'primary' },
-      { label: 'Gemini AI', accent: 'secondary' },
-      { label: 'Google Stitch UI', accent: 'secondary' },
+      { label: 'Gemini AI', accent: 'secondary' }
     ],
     githubUrl: PROFILE.githubUrl,
     status:'pending',
