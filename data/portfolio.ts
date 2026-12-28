@@ -254,12 +254,12 @@ export const PROJECTS: ProjectEntry[] = [
       { label: 'React.js', accent: 'primary' },
       { label: 'TypeScript', accent: 'primary' },
       { label: 'Tailwind CSS', accent: 'primary' },
-      { label: 'Gemini AI', accent: 'secondary' }
+      { label: 'Groq AI', accent: 'primary' }
     ],
     githubUrl: PROFILE.githubUrl,
     status:'pending',
    architectureSummary:
-  'Developed using Next.js, React.js, and TypeScript, with HTTP-only cookie-based authentication, Google Stitch-generated UI integration, and Gemini AI-powered conversational assistance for UAE real estate queries.',  },
+  'Developed using Next.js, React.js, and TypeScript, with HTTP-only cookie-based authentication and GROQ AI-powered conversational assistance for Aurelia Real Estate Queries.',  },
   {
     id: 'touring-app',
     title: 'Touring App',
