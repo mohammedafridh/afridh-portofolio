@@ -246,7 +246,7 @@ export const PROJECTS: ProjectEntry[] = [
     demoUrl:'https://aurelia-real-estate-platform.vercel.app/',
     type:'Personnal',
     description:
-  'A responsive UAE-focused real estate platform featuring property discovery, secure JWT-based authentication, and an AI-powered assistant using Gemini AI to answer queries related to the UAE property market.',
+  'A responsive UAE-focused real estate platform featuring property discovery, secure JWT-based authentication, and an AI-powered assistant using GROQ AI to answer queries related to the AURELIA Properties.',
     image: realestateImg,
     imageAlt: 'Aurelia UAE Real Estate Platform interface',
     technologies: [
