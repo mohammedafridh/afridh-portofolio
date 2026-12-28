@@ -214,12 +214,12 @@ export const PROJECTS: ProjectEntry[] = [
       { label: 'Node.js', accent: 'primary' },
       { label: 'Express.js', accent: 'primary' },
       { label: 'SAP Service Layer', accent: 'secondary' },
-      { label: 'PostgreSQL', accent: 'primary' },
+      { label: 'Microsoft SQL Server', accent: 'primary' },
     ],
     githubUrl: PROFILE.githubUrl,
     status:'done',
    architectureSummary:
-  'Integrates with SAP Business One through the Service Layer and synchronizes master data into PostgreSQL to improve performance and reduce repeated SAP API calls. Supports order-based and manual stock requests, vehicle and crew allocation, multiple loading requests, sales representative-wise stock accountability, and controlled unloading workflows.',  },
+  'Integrates with SAP Business One through the Service Layer and synchronizes master data into Microsoft SQL Server to improve performance and reduce repeated SAP API calls. Supports order-based and manual stock requests, vehicle and crew allocation, multiple loading requests, sales representative-wise stock accountability, and controlled unloading workflows.',  },
   {
     id: 'commission-calculation',
     title: 'Commission Calculation Module',
@@ -234,7 +234,7 @@ export const PROJECTS: ProjectEntry[] = [
       { label: 'Node.js', accent: 'primary' },
       { label: 'Express.js', accent: 'primary' },
       { label: 'SAP Service Layer', accent: 'secondary' },
-      { label: 'PostgreSQL', accent: 'primary' },
+      { label: 'Microsoft SQL Server', accent: 'primary' },
     ],
     githubUrl: PROFILE.githubUrl,
     status:'done',
