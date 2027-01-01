@@ -40,7 +40,7 @@ export default function HeroSection() {
             I&apos;m a Full Stack Developer specializing in building scalable web applications, 
             enterprise solutions, and modern digital experiences using{' '}
             <span className="text-primary font-medium">React.js</span>,{' '}
-            <span className="text-secondary font-medium">Next.js</span>, {' '}
+            <span className="text-primary font-medium">Next.js</span>, {' '}
             <span className="text-primary font-medium">Node.js</span>, and{' '}
             <span className="text-primary font-medium">Databases</span>.
           </p>
