@@ -22,7 +22,7 @@ export const PROFILE = {
   email: 'afridh7788@gmail.com',
   linkedinUrl: 'https://www.linkedin.com/in/mohamed-afridh-a4b5b0346/',
   githubUrl: '',
-  whatsappUrl:'https://wa.me/94763641541',
+  whatsappUrl: 'https://wa.me/94763641541',
   heroImage: heroVisual,
   heroImageAlt: 'Abstract 3D developer architecture and code prism',
 };
@@ -49,7 +49,7 @@ export const SOCIAL_LINKS: SocialLink[] = [
     href: `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(PROFILE.email)}`,
     external: true,
   },
-   {
+  {
     id: 'whatsapp',
     label: 'Whatsapp',
     href: PROFILE.whatsappUrl,
@@ -148,10 +148,10 @@ export const EXPERIENCE_ENTRIES: ExperienceEntry[] = [
     period: 'February 2026 – December 2026',
     dotAccent: 'primary',
     highlights: [
-      'Designed, developed, and deployed a custom ERP system.',
-      'Developed inventory, sales, purchasing, accounting, and user management modules.',
-      'Worked with React.js, Node.js, Express.js, and PostgreSQL.',
-      'Managed production deployments, maintenance, and database restoration.',
+      'Designed, built and deployed a custom ERP from the ground up, covering inventory, sales, purchasing, reporting and user administration.',
+      'Used Node.js clustering to support many users at once, and threading to generate large reports.',
+      'Built the React.js frontend, REST APIs and PostgreSQL database',
+      'Tested each module with the client, then maintained the live system in production.',
     ],
   },
   {
@@ -161,10 +161,11 @@ export const EXPERIENCE_ENTRIES: ExperienceEntry[] = [
     period: 'April 2024 – December 2025',
     dotAccent: 'secondary',
     highlights: [
-      'Developed full-stack applications and REST APIs.',
-      'Integrated external applications with SAP Business One.',
-      'Led a two-person development team.',
-      'Managed production deployments using Nginx, IIS, and Windows Services.',
+      'Built vehicle loading and sales commission modules with Node.js and SQL Server, integrated with SAP Business One.',
+      'Synchronized large volumes of SAP records using SAP HANA queries, and posted transactions through the Service Layer.',
+      'Wrote T-SQL queries and stored procedures.',
+      'Led a two-person team, and took over code from other developers.',
+      'Deployed and supported live customer systems on Nginx, IIS and Windows Services.'
     ],
   },
   {
@@ -173,8 +174,10 @@ export const EXPERIENCE_ENTRIES: ExperienceEntry[] = [
     company: 'Perfect Business Solution Services (Pvt) Ltd',
     period: 'September 2023 – March 2024',
     dotAccent: 'outline',
-    summary:
-      'Assisted in building full-stack web modules, testing RESTful endpoints, and supporting enterprise application workflows.',
+    highlights: [
+      'Helped build product features and debug frontend and backend code.',
+      'Took part in code reviews with senior engineers.'
+    ]
   },
 ];
 
@@ -182,10 +185,10 @@ export const PROJECTS: ProjectEntry[] = [
   {
     id: 'tech-brands-erp',
     title: 'Tech Brands ERP',
-    demoUrl:'',
-    type:'Client',
-   description:
-  'A custom ERP solution developed for a wholesale and retail electronics business, covering inventory management, sales, purchasing, accounting, and user administration through iterative development and production deployment.',
+    demoUrl: '',
+    type: 'Client',
+    description:
+      'A custom ERP solution developed for a wholesale and retail electronics business, covering inventory management, sales, purchasing, accounting, and user administration through iterative development and production deployment.',
     image: projectErpImg,
     imageAlt: 'Tech Brands ERP dashboard interface',
     technologies: [
@@ -197,16 +200,17 @@ export const PROJECTS: ProjectEntry[] = [
       { label: 'JWT', accent: 'primary' },
     ],
     githubUrl: PROFILE.githubUrl,
-    status:'done',
-   architectureSummary:
-  'Developed end-to-end using React.js, Node.js, Express.js, and PostgreSQL, with modular business functionality, REST APIs, JWT authentication, Nginx deployment, and database backup and restoration.',  },
+    status: 'done',
+    architectureSummary:
+      'Developed end-to-end using React.js, Node.js, Express.js, and PostgreSQL, with modular business functionality, REST APIs, JWT authentication, Nginx deployment, and database backup and restoration.',
+  },
   {
     id: 'loading-module',
     title: 'Loading Module',
-    demoUrl:'',
-    type:'Client',
-   description:
-  'A warehouse and vehicle loading management system integrated with SAP Business One, featuring manual and scheduled synchronization of item, warehouse, and employee master data, stock requests, vehicle allocation, dual loading, gate passes, stock tracking, and unloading with reconciliation and approval.',
+    demoUrl: '',
+    type: 'Client',
+    description:
+      'A warehouse and vehicle loading management system integrated with SAP Business One, featuring manual and scheduled synchronization of item, warehouse, and employee master data, stock requests, vehicle allocation, dual loading, gate passes, stock tracking, and unloading with reconciliation and approval.',
     image: projectErpImg,
     imageAlt: 'Loading Module warehouse management interface',
     technologies: [
@@ -217,16 +221,17 @@ export const PROJECTS: ProjectEntry[] = [
       { label: 'Microsoft SQL Server', accent: 'primary' },
     ],
     githubUrl: PROFILE.githubUrl,
-    status:'done',
-   architectureSummary:
-  'Integrates with SAP Business One through the Service Layer and synchronizes master data into Microsoft SQL Server to improve performance and reduce repeated SAP API calls. Supports order-based and manual stock requests, vehicle and crew allocation, multiple loading requests, sales representative-wise stock accountability, and controlled unloading workflows.',  },
+    status: 'done',
+    architectureSummary:
+      'Integrates with SAP Business One through the Service Layer and synchronizes master data into Microsoft SQL Server to improve performance and reduce repeated SAP API calls. Supports order-based and manual stock requests, vehicle and crew allocation, multiple loading requests, sales representative-wise stock accountability, and controlled unloading workflows.',
+  },
   {
     id: 'commission-calculation',
     title: 'Commission Calculation Module',
-    demoUrl:'',
-    type:'Client',
+    demoUrl: '',
+    type: 'Client',
     description:
-  'An external commission calculation application integrated with SAP Business One, enabling multiple users to access SAP business data without individual SAP user licences. Retrieves invoices, credit notes, sales employee, customer, and item master data to automate commission calculations based on configurable rules and selected reporting periods.',
+      'An external commission calculation application integrated with SAP Business One, enabling multiple users to access SAP business data without individual SAP user licences. Retrieves invoices, credit notes, sales employee, customer, and item master data to automate commission calculations based on configurable rules and selected reporting periods.',
     image: projectErpImg,
     imageAlt: 'Commission Calculation Module interface',
     technologies: [
@@ -237,16 +242,17 @@ export const PROJECTS: ProjectEntry[] = [
       { label: 'Microsoft SQL Server', accent: 'primary' },
     ],
     githubUrl: PROFILE.githubUrl,
-    status:'done',
+    status: 'done',
     architectureSummary:
-  'Integrates with SAP Business One through the Service Layer to retrieve relevant business data and process commission calculations using configurable rules and reporting periods, providing multi-user access without requiring individual SAP user licences.',  },
+      'Integrates with SAP Business One through the Service Layer to retrieve relevant business data and process commission calculations using configurable rules and reporting periods, providing multi-user access without requiring individual SAP user licences.',
+  },
   {
     id: 'aurelia-real-estate',
     title: 'Aurelia | UAE Real Estate Platform',
-    demoUrl:'https://aurelia-real-estate-platform.vercel.app/',
-    type:'Personnal',
+    demoUrl: 'https://aurelia-real-estate-platform.vercel.app/',
+    type: 'Personnal',
     description:
-  'A responsive UAE-focused real estate platform featuring property discovery, secure JWT-based authentication, and an AI-powered assistant using GROQ AI to answer queries related to the AURELIA Properties.',
+      'A responsive UAE-focused real estate platform featuring property discovery, secure JWT-based authentication, and an AI-powered assistant using GROQ AI to answer queries related to the AURELIA Properties.',
     image: realestateImg,
     imageAlt: 'Aurelia UAE Real Estate Platform interface',
     technologies: [
@@ -257,16 +263,17 @@ export const PROJECTS: ProjectEntry[] = [
       { label: 'Groq AI', accent: 'primary' }
     ],
     githubUrl: PROFILE.githubUrl,
-    status:'pending',
-   architectureSummary:
-  'Developed using Next.js, React.js, and TypeScript, with HTTP-only cookie-based authentication and GROQ AI-powered conversational assistance for Aurelia Real Estate Queries.',  },
+    status: 'pending',
+    architectureSummary:
+      'Developed using Next.js, React.js, and TypeScript, with HTTP-only cookie-based authentication and GROQ AI-powered conversational assistance for Aurelia Real Estate Queries.',
+  },
   {
     id: 'touring-app',
     title: 'Touring App',
-    demoUrl:'https://touring-app-chi.vercel.app/',
-    type:'Personnal',
-   description:
-  'A responsive Sri Lanka travel platform featuring destination and hotel discovery, reviews, interactive sliders, and secure authentication with global user state management.',
+    demoUrl: 'https://touring-app-chi.vercel.app/',
+    type: 'Personnal',
+    description:
+      'A responsive Sri Lanka travel platform featuring destination and hotel discovery, reviews, interactive sliders, and secure authentication with global user state management.',
     image: touringImg,
     imageAlt: 'Touring App Sri Lanka travel platform interface',
     technologies: [
@@ -278,16 +285,17 @@ export const PROJECTS: ProjectEntry[] = [
     ],
     githubUrl: PROFILE.githubUrl,
     featuredWide: false,
-    status:'pending',
-   architectureSummary:
-  'Developed using Next.js, React.js, and TypeScript, with JWT authentication, HTTP-only cookie-based session management, REST API integration, and React Context API for global authentication state, user verification, and logout functionality.',  },
-   {
+    status: 'pending',
+    architectureSummary:
+      'Developed using Next.js, React.js, and TypeScript, with JWT authentication, HTTP-only cookie-based session management, REST API integration, and React Context API for global authentication state, user verification, and logout functionality.',
+  },
+  {
     id: 'looky-tap',
     title: 'Looky Tap',
-    demoUrl:'https://lookytap.com/',
-    type:'Personnal',
+    demoUrl: 'https://lookytap.com/',
+    type: 'Personnal',
     description:
-  'A mobile-optimized smart digital business card application leveraging NFC technology and QR code scanning for contactless sharing of professional information, featuring instant contact saving, direct calling, social media integration, Google Maps directions, brand identity display, and an image gallery.',    image: lookytapImg,
+      'A mobile-optimized smart digital business card application leveraging NFC technology and QR code scanning for contactless sharing of professional information, featuring instant contact saving, direct calling, social media integration, Google Maps directions, brand identity display, and an image gallery.', image: lookytapImg,
     imageAlt: 'lookytap platform interface',
     technologies: [
       { label: 'React.js', accent: 'primary' },
@@ -298,7 +306,8 @@ export const PROJECTS: ProjectEntry[] = [
     ],
     githubUrl: PROFILE.githubUrl,
     featuredWide: false,
-    status:'done',
+    status: 'done',
     architectureSummary:
-  'Designed with a mobile-first responsive interface, integrating NFC technology and QR code scanning with contact management, social media links, location directions, and business image galleries to provide a seamless paperless networking experience.',  },
+      'Designed with a mobile-first responsive interface, integrating NFC technology and QR code scanning with contact management, social media links, location directions, and business image galleries to provide a seamless paperless networking experience.',
+  },
 ];
